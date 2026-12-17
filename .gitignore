@@ -1,0 +1,31 @@
+# IDE and local operating system files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Dependencies and generated outputs
+node_modules/
+coverage/
+dist/
+playwright-report/
+test-results/
+*.log
+*.tmp
+*.swp
+*~
+
+# Local configuration and credentials
+.env
+.env.*
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Unused files from the local project template
+/index.js
+/package.json
+/package-lock.json
