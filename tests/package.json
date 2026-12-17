@@ -1,0 +1,11 @@
+{
+  "name": "novaskill-e2e",
+  "private": true,
+  "scripts": {
+    "install:chromium": "node ./node_modules/@playwright/test/cli.js install chromium",
+    "test": "node ./node_modules/@playwright/test/cli.js test dashboard.spec.cjs --workers=1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.57.0"
+  }
+}
